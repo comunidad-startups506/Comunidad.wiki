@@ -8,13 +8,13 @@ La herramienta está sujeta a cambios para su mejora y optimización
 
 ### Dinámica
 
-Escribir problemas que percibimos
+Expresar y diagnosticar problemas que percibimos.
 
 ## Columna: En Consideración
 
 ### Dinámica
 
-Revisar las propuestas de acción
+Proponer y revisar un plan de acción.
 
 ## Columna: En acción
 
