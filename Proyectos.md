@@ -1,5 +1,3 @@
-# Proyectos (Projects)
-
 ## Lluvia de Ideas
 
 ### Dinámica
