@@ -1,3 +1,9 @@
+# Sobre Herramienta
+
+Medio de ideación para promover la producción de valor
+
+La herramienta está sujeta a cambios para su mejora y optimización
+
 ## Lluvia de Ideas
 
 ### Dinámica
