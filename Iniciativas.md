@@ -1,6 +1,6 @@
 # Sobre Herramienta
 
-Medio de ideación para promover la producción de valor
+Medio de ideación para promover la producción de valor. Esta se encuentra en la opción [Projects](https://github.com/startupscr/iniciativas/projects), y específicamente la llamada [Iniciativas](https://github.com/startupscr/iniciativas/projects/1)
 
 La herramienta está sujeta a cambios para su mejora y optimización
 
