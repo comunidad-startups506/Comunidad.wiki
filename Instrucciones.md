@@ -1,6 +1,6 @@
-# Sobre Ramificaciones (Branches)
+# Ramificaciones (Branches)
 
 
 
-# Sobre Solicitudes (Pull Requests)
+# Solicitudes (Pull Requests)
 
