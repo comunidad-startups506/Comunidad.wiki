@@ -4,7 +4,7 @@ Medio de ideación para promover la producción de valor. Esta se encuentra en l
 
 La herramienta está sujeta a cambios para su mejora y optimización
 
-## Lluvia de Ideas
+## Columna: Lluvia de Ideas
 
 ### Dinámica
 
@@ -14,7 +14,7 @@ Aquí añadimos ideas libremente, ideas por idear, ideas por inspirar, ideas par
 
 Flexibilizar y promover la proposición de ideas minimizando incomodidades como el spam, las criticas o los comentarios innecesarios, la dificultad y la escasez de confluencia.
 
-## En Consideración
+## Columna: En Consideración
 
 ### Uso
 
@@ -24,13 +24,13 @@ Ideas pasadas a consideración, donde comentamos y criticamos la idea antes de p
 
 Desarrollar un plan de acción para concretizar ideas o desecharlas
 
-## En Desarrollo
+## Columna: En Desarrollo
 
 ### Propósito
 
 Columna para mantener cuenta del desarrollo de las iniciativas
 
-## Iniciadas
+## Columna: Iniciadas
 
 ### Propósito
 
