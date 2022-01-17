@@ -8,6 +8,6 @@ En este [link](https://docs.github.com/en/pages/getting-started-with-github-page
 
 Utilizando un tema de los que provee Github es tan sencillo como de crear un documento de tipo .md y comenzar a escribir utilizando la herramienta los métodos de texto Markdown.
 
-Hasta cierto punto estos temas se pueden personalizar. Ver [Personalización](https://docs.github.com/en/pages/setting-up-a-github-pages-site-with-jekyll/adding-a-theme-to-your-github-pages-site-using-jekyll#customizing-your-themes-css)
+Hasta cierto punto estos temas se pueden personalizar. Ver [Personalización](https://docs.github.com/en/pages/setting-up-a-github-pages-site-with-jekyll/adding-a-theme-to-your-github-pages-site-using-jekyll#customizing-your-themes-css).
 
-Para personalizar más allá o crear completamente un nuevo diseño, requiere conocimiento de programación. Para realizarlo con Ruby y con Jekyll, ver en la [documentación](https://docs.github.com/en/pages/setting-up-a-github-pages-site-with-jekyll/creating-a-github-pages-site-with-jekyll)
+Para personalizar más allá o crear completamente un nuevo diseño, requiere conocimiento de programación. Para realizarlo con Ruby y con Jekyll, ver en la [documentación](https://docs.github.com/en/pages/setting-up-a-github-pages-site-with-jekyll/creating-a-github-pages-site-with-jekyll).
